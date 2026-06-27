@@ -1,0 +1,6 @@
+# Netlify build config — 静的配信 + Netlify Functions(SAでスプシ直読み)
+[build]
+  publish = "."
+
+[functions]
+  directory = "netlify/functions"

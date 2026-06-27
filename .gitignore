@@ -1,0 +1,23 @@
+# macOS / Windows / Editor
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+
+# Secrets — 絶対にコミットしない
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+service-account*.json
+gcp-credentials.json
+
+# Build / deploy artifacts
+node_modules/
+dist/
+.netlify/
